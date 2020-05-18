@@ -1,0 +1,10 @@
+This wiki consolidates the documentation for the following repositories. Visit [General Setup] before trying to setup this code - 
+
+ - [[**Wiki Page**]()] [success_ssc_object_detection](https://github.com/SUCCESS-MURI/success_ssc_object_detection) - Code for Mask R-CNN based object detection. 
+ - [[**Wiki Page**]()] [success_vrep2baxter]() - Code to create and label baseline, ground-truth and simulation data in V-REP.
+ - [[**Wiki Page**]()] [success_mujoco2baxter]() - Code to create data in MuJoCo; translate data generate in V-REP to MuJoCo.
+ - [[**Wiki Page**]()] [success_physics_intuition]() - Code to train the physics intuition models and conduct data analysis. 
+
+To be added - 
+ - success_physics_intuition_ros - ROS wrapper. 
+ - success_ssc_object_detection_ros - ROS wrapper. 
