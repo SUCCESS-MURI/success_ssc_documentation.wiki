@@ -1,4 +1,4 @@
-This wiki consolidates the documentation for the following repositories. Visit [General Setup] before trying to setup this code - 
+This wiki consolidates the documentation for the following repositories. Visit [[General Setup](https://github.com/SUCCESS-MURI/success_ssc_documentation/wiki/General-Setup)] before trying to setup this code - 
  - [[**Wiki Page**](https://github.com/SUCCESS-MURI/success_ssc_documentation/wiki/SSC-Object-Detection)] [success_ssc_object_detection](https://github.com/SUCCESS-MURI/success_ssc_object_detection) - Code for Mask R-CNN based object detection. 
  - [[**Wiki Page**](https://github.com/SUCCESS-MURI/success_ssc_documentation/wiki/RW-Data-Cleaning)] [success_rwdatacollection](https://github.com/SUCCESS-MURI/success_rwdatacollection) - Code for data generation and cleaning and depth smoothening. 
  - [[**Wiki Page**](https://github.com/SUCCESS-MURI/success_ssc_documentation/wiki/VREP2Baxter)] [success_vrep2baxter](https://github.com/SUCCESS-MURI/success_vrep2baxter) - Code to create and label baseline, ground-truth and simulation data in V-REP.
