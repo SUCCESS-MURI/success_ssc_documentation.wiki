@@ -21,5 +21,3 @@ I use MuJoCo to generate realistic images of the V-REP data. A good place to set
 ## Setting up Object Detection
 
 This is probably the only repository that uses Anaconda to create it's virtual environment. This is a modified version of Facebook's Mask R-CNN repository. Checkout the install instructions [here](https://github.com/facebookresearch/maskrcnn-benchmark/blob/master/INSTALL.md).
-
-## Setting up 
