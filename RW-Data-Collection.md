@@ -79,5 +79,19 @@ This will create a separate directory by the name _Jenga_Cropped_ which would ha
 
 ![na](https://github.com/SUCCESS-MURI/success_ssc_documentation/raw/master/images/rw3.png)
 
+The generate prediction file looks like - 
 
-**Note:** The labels file generated - predictions.json in the final format is replaced by the simulator generated groundtruth label file as explained in [VREP2Baxter](https://github.com/SUCCESS-MURI/success_ssc_documentation/wiki/VREP2Baxter). Here the predictions.json corresponds to my own manual annotations. 
+```
+{
+    "env-h=6-s=8-n=6-r=0": 1,
+    "env-h=6-s=8-n=6-r=1": 1,
+    "env-h=6-s=8-n=6-r=2": 0,
+    "env-h=6-s=8-n=6-r=3": 1,
+    "env-h=6-s=8-n=6-r=4": 1,
+    "env-h=6-s=8-n=6-r=5": 0,
+    "env-h=7-s=5-n=7-r=0": 1,
+    ...
+}
+```
+
+**Note:** The labels file generated - jenga_run5_predictions_l1.json in the final format is replaced by the simulator generated groundtruth label file as explained in [VREP2Baxter](https://github.com/SUCCESS-MURI/success_ssc_documentation/wiki/VREP2Baxter). Here the predictions.json corresponds to my own manual annotations which are no longer used beyond a sanity check. For testing the real-world data against our model we also create the test file format _jenga_run5_shapestacks_l1_test.json_ that contains the list of scenarios we want to test against our model. It should be noted that the scenarios generated in simulation during training are split into train, validation and test (creating 3 such files) but for the real-world evaluation all the scenarios are directly in the test set. 
