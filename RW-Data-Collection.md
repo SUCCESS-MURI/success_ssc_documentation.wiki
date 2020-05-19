@@ -11,17 +11,21 @@ There are 2 ways to collect images Use _clickrgb.py_ to collect RGB images by pr
    python3 clickrgb.py --kinectid 0 --force
 ```
 
-To collect RGB-D images use _clickrgbd.py_ instead. We do not perform the cropping here as it is performed in the next sections alongside depth smoothing (no specific reason I just needed the intermediate data for running a baseline that required the whole scene). Although a better way to get accurate depth registered images is to use [kinect2_viewer](https://github.com/SUCCESS-MURI/iai_kinect2/tree/master/kinect2_viewer) manually. I found that it performs better depth registration than the python libfreenect2 wrapper. Either way after obtaining the images, I organize the data as follows - 
+To collect RGB-D images use _clickrgbd.py_ instead. We do not perform the cropping here as it is performed in the next sections alongside depth smoothing (no specific reason I just needed the intermediate data for running a baseline that required the whole scene). Although a better way to get accurate depth registered images is to use [kinect2_viewer](https://github.com/SUCCESS-MURI/iai_kinect2/tree/master/kinect2_viewer) manually. I found that it performs better depth registration than the python libfreenect2 wrapper. Either way after obtaining the images, the data is organized as follows - 
+
+![na](https://github.com/SUCCESS-MURI/success_ssc_documentation/raw/master/images/clutter_1.png)
 
 ## Annotate Masks
 For each scene we manually annotate masks using [RectLabel](https://rectlabel.com/) (mac only). We dump all the annotations and masks for each set (multiple views) of a scene. The data is stored under Masks and turns out as follows - 
+
+![na](https://github.com/SUCCESS-MURI/success_ssc_documentation/raw/master/images/clutter_1_masks_inside.png)
 
 ## Cropping + Depth Smoothing
 Next we crop the image, normalize the depth images and fill in the holes. I tried using a python based hole-filling library ([link](https://github.com/intelligent-control-lab/Kinect_Smoothing)) but that gave really mediocre results such as - 
 
 In the end I used a separate depth smoothing matlab implementation from [here](https://cs.nyu.edu/~silberman/datasets/nyu_depth_v2.html) and it gave much better results. The script to run it is present in the same repository under _depth-toolbox/cleandataset.m_. You may need to change some path changes in the first few lines. 
 
-To run this section you can use the command mentioned under _runme_crop_<jenga>_ - 
+To run this section you can use the command mentioned under _runme_crop_jenga_/_runme_crop_clutter_ - 
 
 ```
 python3 cropdata.py \
@@ -32,6 +36,8 @@ python3 cropdata.py \
 ```
 
 This will create a separate directory by the name _Jenga_Cropped_ which would have folders that look like -
+
+![na](https://github.com/SUCCESS-MURI/success_ssc_documentation/raw/master/images/rw4.png)
 
 As you can figure, we need the groundtruth labels file for this section. This is a file created by annotating the groundtruth data but is mainly meant to get the number of objects per scene. This file was manually constructed (my perceived labels). In the code I use the labels file that looks like - 
 
@@ -70,6 +76,8 @@ python3 formatdata.py \
 ```
 
 This will create a separate directory by the name _Jenga_Cropped_ which would have folders that look like -
+
+![na](https://github.com/SUCCESS-MURI/success_ssc_documentation/raw/master/images/rw3.png)
 
 
 **Note:** The labels file generated - predictions.json in the final format is replaced by the simulator generated groundtruth label file as explained in [VREP2Baxter](https://github.com/SUCCESS-MURI/success_ssc_documentation/wiki/VREP2Baxter). Here the predictions.json corresponds to my own manual annotations. 
