@@ -9,3 +9,5 @@ This wiki consolidates the documentation for the following repositories. Visit [
 To be added - 
  - success_physics_intuition_ros - ROS wrapper. 
  - success_ssc_object_detection_ros - ROS wrapper. 
+
+Demo Tutorial - [Link](https://github.com/SUCCESS-MURI/success_ssc_documentation/wiki/Demo-Tutorial)
