@@ -4,6 +4,8 @@ Branch - master/active_bayesian
 
 ## SUCCESS PHYSICS INTUITION
 
+![na](https://github.com/SUCCESS-MURI/success_ssc_documentation/raw/master/images/results_rw.png)
+
 This repository holds the code for learning physics intuition models and evaluating them on our simulation and real-world dataset ([Dataset Details](https://github.com/SUCCESS-MURI/success_ssc_documentation/wiki/Dataset-Details)). 
 
 ## Overview
