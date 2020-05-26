@@ -71,7 +71,7 @@ The contents of the file are -
 ```
 CUDA_VISIBLE_DEVICES=0 python3 main.py \
 --process test \
---testmode vote \
+--testmode single \
 --modeltype alexnet \
 --data_dir $SUCCESS_SSC_DATA/dataset \
 --experiment_dir $SUCCESS_SSC_DATA/experiments \
@@ -81,7 +81,7 @@ CUDA_VISIBLE_DEVICES=0 python3 main.py \
 --num_samples 5 \
 --num_data_loader_workers 0 \
 --batch_size 1 \
---uniqueid alexnet_tower_vote \
+--uniqueid alexnet_tower_single \
 --transfer_from $SUCCESS_SSC_DATA/final_models/alexnet_tower_single.pkl
 ```
 This will lead to dumped predictions in the folder "predictions_dump" for each scene. 
