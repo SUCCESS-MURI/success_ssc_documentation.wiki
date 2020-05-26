@@ -1,4 +1,8 @@
-# SUCCESS PHYSICS INTUITION
+Repository - [https://github.com/SUCCESS-MURI/success_physics_intuition](https://github.com/SUCCESS-MURI/success_physics_intuition)
+
+Branch - master/active_bayesian
+
+## SUCCESS PHYSICS INTUITION
 
 This repository holds the code for learning physics intuition models and evaluating them on our simulation and real-world dataset ([Dataset Details](https://github.com/SUCCESS-MURI/success_ssc_documentation/wiki/Dataset-Details)). 
 
