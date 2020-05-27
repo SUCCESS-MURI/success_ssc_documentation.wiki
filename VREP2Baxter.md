@@ -6,8 +6,8 @@ Branch - active
 
 ## VREP2Baxter
 
-<img src="https://github.com/SUCCESS-MURI/success_ssc_documentation/raw/master/images/skillagnostic.gif" height="250" />
-<img src="https://github.com/SUCCESS-MURI/success_ssc_documentation/raw/master/images/skillspecific.gif" height="250" />
+<img src="https://github.com/SUCCESS-MURI/success_ssc_documentation/raw/master/images/skillagnostic.gif" height="200" />
+<img src="https://github.com/SUCCESS-MURI/success_ssc_documentation/raw/master/images/skillspecific.gif" height="200" />
 
 This repository is mainly meant for the following things - 
 
