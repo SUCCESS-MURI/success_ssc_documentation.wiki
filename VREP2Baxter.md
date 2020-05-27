@@ -4,7 +4,11 @@ Repository - [https://github.com/SUCCESS-MURI/success_vrep2baxter](https://githu
 
 Branch - active
 
-## Overview
+## VREP2Baxter
+
+<img src="https://github.com/SUCCESS-MURI/success_ssc_documentation/raw/master/images/skillagnostic.gif" height="250" />
+<img src="https://github.com/SUCCESS-MURI/success_ssc_documentation/raw/master/images/skillspecific.gif" height="250" />
+
 This repository is mainly meant for the following things - 
 
  - Create block world data - random clutter/jenga scenarios. 
@@ -79,11 +83,83 @@ Your data files will be generated in _/data/jenga_run1_. A sample file with a si
 
 ## Label Block Data
 
+After the data (random scenes), we will remove a block at a time from each scene and create a label for the scene. We do this in 2 ways - (1) skill-agnostic and (2) skill-specific (as shown above in the images). The data is labelled using the following command - 
 
-## Recreate and Label Ground Truth Data
+```
+source runme_label
+```
+
+The contents are as follows - 
+
+```
+python2 scripts/label_dataset.py \
+--data_dir /data \
+--run_id clutter_run1
+```
+
+In case the code crashes for any reason we cache the progress so far. The code can be resumed by passing the flag **--cont**. To run the skill-specific version we pass the flag - **--skill**. 
 
 ## Recreate and Label Baseline Results
 
+Our baseline method uses a 
+
+
+## Recreate and Label Real-World Ground Truth Data
+
+To get the labels for the ground truth data we recreate that data in VREP. 
+
+### Recreate Jenga Ground Truth
+For Jenga scenes we simply create an abstract representation of the real-world jenga scene as follows- 
+
+```
+{
+    "representation": [
+        [0,1,1],
+        [1,0,1],
+        [0,1,1],
+        [1,1,1].
+    ]
+}
+```
+
+Organize the data as shown in [Dataset Details](https://github.com/SUCCESS-MURI/success_ssc_documentation/wiki/Dataset-Details) and run ```source runme_create_jenga_groundtruth```.
+
+Note the order of the blocks in each layer (from the view in SSCV0.2) - 
+
+<img align="center" src="https://github.com/SUCCESS-MURI/success_ssc_documentation/raw/master/images/verify.png" />
+
+
+### Recreate Clutter Ground Truth
+
+<img align="center" src="https://github.com/SUCCESS-MURI/success_ssc_documentation/raw/master/images/verify2.png" />
+
+For clutter scenes we use the results from the baseline methods and manually correct them and save them again. For this use the script - ```runme_create_clutter_groundtruth```.
+
 ## Prepare Data
 
+To prepare data for the physics intuition code use _runme_prepare_shapestacks** - 
+
+```
+python2 scripts/prep_dataset_shapestacks.py \
+--data_dir /home/sarthaka/success_ssc_data/data \
+--run_id jenga_run1
+```
+
 ## Visualize Predictions
+
+
+<img src="https://github.com/SUCCESS-MURI/success_ssc_documentation/raw/master/images/vrepvisualization" />
+
+Predictions are obtained by running the test scripts in the [Physics Intuition](https://github.com/SUCCESS-MURI/success_physics_intuition) code. Use the following command to visualize a specific file - 
+
+```
+python2 scripts/view_sample.py \
+--data_dir /success_ssc_data/dataset \
+--run_id clutter_run1 \
+--run_identifier l1 \
+--scenariofile /home/lab/baxter/ros_ws/baxter_dev/extern/success_physics_intuition/predictions/$1 \
+--cameraindex 0 \
+--blockindex 3
+```
+
+Here $1 is the name of file that is passed to the script as ```source runme_view_sample $1```. **--groundtruth** flag visualizes the ground truth, **--single** flag visualizes a single block prediction based on the passed file and block index. The significance and meaning of l1, clutter_run1, etc is all described in the physics intuition wiki.  
