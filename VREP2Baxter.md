@@ -101,8 +101,36 @@ In case the code crashes for any reason we cache the progress so far. The code c
 
 ## Recreate and Label Baseline Results
 
-Our baseline method uses a 
+<img src="https://github.com/SUCCESS-MURI/success_ssc_documentation/raw/master/images/baseline.png" width="800" />
 
+Our baseline method uses a model-based search algorithm (PERCH) to find pose of the blocks from the real-world scene and provide a dump like this- 
+
+```
+{
+  "poses": [
+    {
+      "location": [
+        -0.20949179318982647,
+        0.06586909420609273,
+        0.1100272683099654
+      ],
+      "quaternion_xyzw": [
+        -0.1702234112709237,
+        -0.683668939476646,
+        -0.10143278257957404,
+        0.7023760830696991
+      ],
+      "category_id": 0,
+      "id": 0,
+      "type": "jenga"
+    }
+  ],
+  "num_objects": 1,
+  "runtime": 9.84342
+}
+```
+
+To run it use ```source runme_create_baseline```. The camera index parameter selects the camera angle we want to use for the baseline as it uses a single camera. The data can be downloaded from [Dataset Details](https://github.com/SUCCESS-MURI/success_ssc_documentation/wiki/Dataset-Details). 
 
 ## Recreate and Label Real-World Ground Truth Data
 
