@@ -9,6 +9,6 @@ This wiki consolidates the documentation for the following repositories. Visit [
 Demo Tutorial (For Tim) - [Link](https://github.com/SUCCESS-MURI/success_ssc_documentation/wiki/Demo-Tutorial)
 
 ROS Extensions (For Tyler) - 
- - [[**Wiki Page**](https://github.com/SUCCESS-MURI/success_ssc_documentation/wiki/ROS-Physics-Intuition)] [ros_ssc_physicsintuition](https://github.com/SUCCESS-MURI/ros_ssc_physicsintuition) - ROS wrapper. 
- - [[**Wiki Page**](https://github.com/SUCCESS-MURI/success_ssc_documentation/wiki/ROS-Object-Detection)] [ros_ssc_objectdetection](https://github.com/SUCCESS-MURI/ros_ssc_objectdetection) - ROS wrapper. 
- - [[**Wiki Page**](https://github.com/SUCCESS-MURI/success_ssc_documentation/wiki/ROS-Demo-Tester)] [ros_ssc_demotester](https://github.com/SUCCESS-MURI/ros_ssc_demotester) - ROS wrapper. 
+ - [[**Wiki Page**](https://github.com/SUCCESS-MURI/success_ssc_documentation/wiki/ROS-Physics-Intuition)] [ros_ssc_physicsintuition](https://github.com/SUCCESS-MURI/ros_ssc_physicsintuition) - ROS wrapper (Runs a Service).  
+ - [[**Wiki Page**](https://github.com/SUCCESS-MURI/success_ssc_documentation/wiki/ROS-Object-Detection)] [ros_ssc_objectdetection](https://github.com/SUCCESS-MURI/ros_ssc_objectdetection) - ROS wrapper (Runs a Service). 
+ - [[**Wiki Page**](https://github.com/SUCCESS-MURI/success_ssc_documentation/wiki/ROS-Demo-Tester)] [ros_ssc_demotester](https://github.com/SUCCESS-MURI/ros_ssc_demotester) - ROS wrapper (Calls Services). 
