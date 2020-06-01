@@ -18,6 +18,8 @@ float32 prediction
 float32 uncertainty
 ```
 
+Input is an array of masks, depth images and color images. Currently for single camera inferences these are single element lists. Output is the prediction value and the uncertainty around that value. 
+
 ## Parameters
 
 The parameters are exposed in the launch files but currently the only relevant one is the ```model_path``` and ```gpu```.
@@ -36,8 +38,6 @@ The parameters are exposed in the launch files but currently the only relevant o
 	</node>
 </launch>
 ```
-
-Input is an array of masks, depth images and color images. Currently for single camera inferences these are single element lists. Output is the prediction value and the uncertainty around that value. 
 
 ## TODO
 
