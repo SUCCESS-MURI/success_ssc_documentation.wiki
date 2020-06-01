@@ -6,7 +6,6 @@ Branch - Master
 
 This ROS package hosts a service **physicsintuition** ("/physicsintuition/physicsintuition/").
 
-## Parameters
 We can simply observe the service structure - 
 
 ```
@@ -17,6 +16,25 @@ sensor_msgs/Image[] colors
 bool success
 float32 prediction
 float32 uncertainty
+```
+
+## Parameters
+
+The parameters are exposed in the launch files but currently the only relevant one is the ```model_path``` and ```gpu```.
+
+```
+<launch>
+	<node pkg="ros_ssc_physicsintuition" type="physicsintuition_runner.py" name="physicsintuition">
+		<param name="model_path" value="/home/lab/baxter/baxter_dev/src/ros_ssc_physicsintuition/models/alexnet_clutter_single_depth.pkl" />
+		<!--TODO: create model path based on the passed params-->
+		<param name="datatype" value="clutter" />
+		<param name="include_depth" value="1" />
+		<param name="modeltype" value="alexnet" />
+		<param name="multiview" value="0" />
+		<param name="skill" value="0" />
+		<param name="gpu" value="1" />
+	</node>
+</launch>
 ```
 
 Input is an array of masks, depth images and color images. Currently for single camera inferences these are single element lists. Output is the prediction value and the uncertainty around that value. 
