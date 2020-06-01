@@ -4,6 +4,9 @@ Branch - Master
 
 ## ROS Physics Intuition
 
+
+![na](https://github.com/SUCCESS-MURI/success_ssc_documentation/raw/master/images/pi.png)
+
 This ROS package hosts a service **physicsintuition** ("/physicsintuition/physicsintuition/").
 
 We can simply observe the service structure - 
@@ -19,6 +22,16 @@ float32 uncertainty
 ```
 
 Input is an array of masks, depth images and color images. Currently for single camera inferences these are single element lists. Output is the prediction value and the uncertainty around that value. 
+
+## Run
+
+```
+roslaunch ros_ssc_physicsintuition physicsintuition.launch
+```
+
+## Test
+
+For testing refer to the [demo tester](https://github.com/SUCCESS-MURI/ros_ssc_demotester).
 
 ## Parameters
 
