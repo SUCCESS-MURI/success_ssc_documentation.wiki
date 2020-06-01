@@ -6,8 +6,9 @@ This wiki consolidates the documentation for the following repositories. Visit [
  - [[**Wiki Page**](https://github.com/SUCCESS-MURI/success_ssc_documentation/wiki/MuJoCo2Baxter)] [success_mujoco2baxter](https://github.com/SUCCESS-MURI/success_mujoco2baxter) - Code to create data in MuJoCo; translate data generated in V-REP to MuJoCo.
  - [[**Wiki Page**](https://github.com/SUCCESS-MURI/success_ssc_documentation/wiki/Physics-Intuition)] [success_physics_intuition](https://github.com/SUCCESS-MURI/success_physics_intuition) - Code to train the physics intuition models and conduct data analysis. 
 
-To be added - 
- - success_physics_intuition_ros - ROS wrapper. 
- - success_ssc_object_detection_ros - ROS wrapper. 
+ROS Extensions - 
+ - [ros_ssc_physicsintuition](ros_ssc_physicsintuition) - ROS wrapper. 
+ - [ros_ssc_objectdetection](https://github.com/SUCCESS-MURI/ros_ssc_objectdetection) - ROS wrapper. 
+ - [ros_ssc_demotester](https://github.com/SUCCESS-MURI/ros_ssc_demotester) - ROS wrapper. 
 
 Demo Tutorial - [Link](https://github.com/SUCCESS-MURI/success_ssc_documentation/wiki/Demo-Tutorial)
