@@ -35,7 +35,7 @@ For testing refer to the [demo tester](https://github.com/SUCCESS-MURI/ros_ssc_d
 
 ## Parameters
 
-The parameters are exposed in the launch files but currently the only relevant one is the ```model_path``` and ```gpu```.
+The parameters are exposed in the launch files but currently the only relevant ones right now are ```model_path``` and ```gpu```. 
 
 ```
 <launch>
