@@ -7,6 +7,14 @@ The data is prefixed by a run index to identify the characteristics -
 
 **run1** (used in IROS) - RGB vrep images and configurations
 
+Skill-Agnostic
+ - Jenga (5 - 250, 6- 250, 7 - 250, 8 - 250)
+ - Clutter (2 - 250, 3 - 250, 4 - 250, 5 - 250)
+
+Skill-Specific
+ - Jenga (5 - 100, 6- 100, 7 - 100, 8 - 100)
+ - Clutter (2 - 100, 3 - 100, 4 - 100, 5 - 100)
+
 **run2** (used in IROS) - RGBD mujoco images and configurations (scenes directly generated in MuJoCo)
 
 **run3** (used in IROS) - RGBD mujoco images and noisy configurations (noisy scenes directly generated in MuJoCo)
