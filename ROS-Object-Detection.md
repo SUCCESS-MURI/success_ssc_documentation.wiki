@@ -24,7 +24,7 @@ sensor_msgs/Image depth
 sensor_msgs/Image color
 ```
 
-Input is a string that chooses the object detection method [thresholding/maskrcnn]. Currently only thresholding is supported (one block per color - 5 colors: red, orange, green, blue, violet). This package subscribes to the following 2 topics to get the kinect feed -
+Input is a string that chooses the object detection method [thresholding/maskrcnn]. Currently only thresholding is supported (one block per color - 5 colors (labels): red, orange, green, blue, violet). This package subscribes to the following 2 topics to get the kinect feed -
 
 ```
 /kinect2/qhd/image_color_rect 
