@@ -23,13 +23,24 @@ Alternatively you can use the [kinect_bridge](https://github.com/SUCCESS-MURI/ia
 
 ## Run
 
+The code requires **objectdetection** and **physicsintuition** services to be available. 
+
+
+```
+roslaunch ros_ssc_objectdetection objectdetection.launch
+```
+
+```
+roslaunch ros_ssc_physicsintuition physicsintuition.launch
+```
+
 ```
 roslaunch ros_ssc_demotester demotester.launch
 ```
 
 ## Test
 
-You can test the code by using the test mode and specifying the path to the static files -
+You can test the code by using the test mode and specifying the path to the static files (will simulate a kinect feed by publishing on the previously mentioned topics) -
 
 ```
 <launch>
