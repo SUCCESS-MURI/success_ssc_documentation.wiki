@@ -26,6 +26,20 @@ python2 scripts/prep_dataset_shapestacks.py \
 --run_id tower_run1
 ```
 
+Also generate the predictions label file (label logics are defined in success_vrep2baxter/utilities/commons.py)
+
+```
+python2 scripts/label_dataset_shapestacks.py \
+--data_dir /data \
+--run_id tower_run1
+```
+
+This will generate something like (tower_run1_predictions) - 
+
+```
+{"env-h=2-s=3-n=2-r=0": 0, "env-h=2-s=3-n=2-r=1": 1, "env-h=2-s=1-n=2-r=0": 0, "env-h=2-s=1-n=2-r=1": 1, "env-h=2-s=0-n=2-r=1": 1, "env-h=2-s=0-n=2-r=0": 0, "env-h=2-s=4-n=2-r=1": 1, "env-h=2-s=4-n=2-r=0": 0, "env-h=2-s=2-n=2-r=1": 1, "env-h=2-s=2-n=2-r=0": 0}
+```
+
 If you want to ignore this step download the dataset from [here](https://github.com/SUCCESS-MURI/success_ssc_datasplit). You would only need folders and files prefixed by "tower". 
 
 ## Setup Physics Intuition code
