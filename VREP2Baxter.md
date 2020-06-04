@@ -173,6 +173,20 @@ python2 scripts/prep_dataset_shapestacks.py \
 --run_id jenga_run1
 ```
 
+Also generate the predictions label file (label logics are defined in success_vrep2baxter/utilities/commons.py)
+
+```
+python2 scripts/label_dataset_shapestacks.py \
+--data_dir /home/sarthaka/success_ssc_data/data \
+--run_id jenga_run1
+```
+
+This will generate something like (jenga_run1_predictions) - 
+
+```
+{"env-h=2-s=3-n=2-r=0": 0, "env-h=2-s=3-n=2-r=1": 1, "env-h=2-s=1-n=2-r=0": 0, "env-h=2-s=1-n=2-r=1": 1, "env-h=2-s=0-n=2-r=1": 1, "env-h=2-s=0-n=2-r=0": 0, "env-h=2-s=4-n=2-r=1": 1, "env-h=2-s=4-n=2-r=0": 0, "env-h=2-s=2-n=2-r=1": 1, "env-h=2-s=2-n=2-r=0": 0}
+```
+
 ## Visualize Predictions
 
 
