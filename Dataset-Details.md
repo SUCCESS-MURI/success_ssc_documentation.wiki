@@ -26,6 +26,7 @@ Skill-Specific
 **run6** (used in Thesis) - subset of run1 RGB vrep images and configurations for Jenga. New Scenes for Clutter. 
  - Jenga (5 - 100, 7 - 100)
  - Clutter-Jenga (2 - 100, 3 - 100, 4 - 100, 5 - 100)
+The Skill-Specific models here have multiple friction values for each scenario. 
 
 **run7** (used in Thesis) - vrep to RGBD mujoco images (converts run6 to mujoco format) - mini dataset
 
