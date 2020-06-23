@@ -37,4 +37,14 @@ The Skill-Specific models here have multiple friction values for each scenario.
 
 **run9** (used in Thesis) - vrep to RGBD mujoco images (converts run8 to mujoco format for jenga, uses new ones for clutter) - complete dataset
 
+**run10** - MuJoCo Groundtruth
+
+**run11** - MuJoCo Baseline
+
+**run12** MuJoCo Baseline Original
+
+**run13** MuJoCo Baseline Noisy
+
+**run14** MuJoCo Baseline Noisy Original
+
 All the data is stored in roughly the same format and variations are handled directly by the data loader in the code.
