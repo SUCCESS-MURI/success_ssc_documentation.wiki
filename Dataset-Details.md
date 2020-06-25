@@ -26,14 +26,14 @@ Skill-Specific
 **run6** (used in Thesis) - subset of run1 RGB vrep images and configurations for Jenga. New Scenes for Clutter. 
  - Jenga (5 - 100, 7 - 100)
  - Clutter-(Jenga Blocks) (2 - 100, 3 - 100, 4 - 100, 5 - 100)
-The Skill-Specific models here have multiple friction values for each scenario. 
+The Skill-Specific models here have multiple friction values for each scenario. (no shapestacks folders created)
 
 **run7** (used in Thesis) - vrep to RGBD mujoco images (converts run6 to mujoco format) - mini dataset
 
 **run8** (used in Thesis) - run1 RGB vrep images and configurations for Jenga. New Scenes for Clutter. 
  - Jenga (5 - 250, 6 - 250, 7 - 250, 8 - 250)
  - Clutter-(Jenga Blocks) (2 - 250, 3 - 250, 4 - 250, 5 - 250)
-The Skill-Specific models here have multiple friction values for each scenario. 
+The Skill-Specific models here have multiple friction values for each scenario. (no specific folders created)
 
 **run9** (used in Thesis) - vrep to RGBD mujoco images (converts run8 to mujoco format for jenga, uses new ones for clutter) - complete dataset
 
