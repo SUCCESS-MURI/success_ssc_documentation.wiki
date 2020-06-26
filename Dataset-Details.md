@@ -39,14 +39,8 @@ The Skill-Specific models here have multiple friction values for each scenario. 
 
 **run10** - MuJoCo Groundtruth
 
-**run11** - MuJoCo Baseline
+**run11** - MuJoCo Baseline Original
 
-**run12** MuJoCo Baseline Original
-
-**run13** MuJoCo Baseline Noisy
-
-**run14** MuJoCo Baseline Noisy Original
-
-**run15** (used in Thesis) - real world RGBD images (different dataset from run4) close up
+**run12** - MuJoCo Baseline Noisy Original
 
 All the data is stored in roughly the same format and variations are handled directly by the data loader in the code.
